@@ -1,6 +1,6 @@
 Status: PARKED (2026-10-18)
 
-Evidence: MALgenta.zip (MediaFire vmo90bmdbkgovab), copy in the session scratchpad.
+Evidence: MALgenta.zip (MediaFire vmo90bmdbkgovab).
 - malware_ample/SyncCenterUpdater.exe: actually a Linux ELF (sha256 8ec5f5a3...9c85). Strings match the .py.
 - sync_center_updater.py: fake beacon. C2 is update.sync-center.net (NXDOMAIN, no DNS records).
 - docs/signature.txt: F5C4612C8848B517DBE7FFE64D7D300D33AC69B3 (40 hex, SHA-1 length). Matches no file in the zip.
